@@ -1,0 +1,49 @@
+
+/* Metal theme override */
+:root {
+  --metal-bg: #0b1120;
+  --metal-panel: #0f1628;
+  --metal-ink: #e5e7eb;
+  --metal-muted: #9ca3af;
+  --metal-accent: #d6b35b;
+  --metal-line: #1f2937;
+}
+html, body { background: var(--metal-bg); color: var(--metal-ink); }
+a { color: inherit; }
+body {
+  background-image:
+    radial-gradient(1200px 600px at 10% -10%, rgba(214,179,91,.08), transparent 60%),
+    radial-gradient(900px 500px at 110% -20%, rgba(59,130,246,.10), transparent 60%),
+    url("./img/metal-brushed.svg");
+  background-size: auto, auto, cover;
+  background-attachment: fixed, fixed, fixed;
+  background-blend-mode: screen, screen, normal;
+}
+header, .header { background: rgba(15,22,40,.85); border-bottom: 1px solid var(--metal-line); backdrop-filter: saturate(1.3) blur(6px); }
+footer, .footer { background: #0a0f1c; border-top: 1px solid var(--metal-line); color: var(--metal-muted); }
+section, .section, .panel, .card, .box, .feature, .content, .container {
+  background: linear-gradient(180deg, rgba(255,255,255,.03), rgba(255,255,255,.015));
+  border: 1px solid var(--metal-line);
+  border-radius: 14px;
+}
+.btn, button, .button, input[type="submit"] {
+  display: inline-flex; align-items: center; gap: .5rem;
+  padding: 10px 14px; border-radius: 12px;
+  border: 1px solid #2a3550;
+  background: linear-gradient(180deg, #0f172a, #0b1322);
+  color: var(--metal-ink);
+  text-decoration: none;
+  box-shadow: 0 6px 20px rgba(0,0,0,.25);
+}
+.btn.primary, .button.primary, button.primary, input[type="submit"].primary {
+  background: linear-gradient(180deg, #e7c977, #caa44d);
+  color: #111827;
+  border-color: transparent;
+  font-weight: 800;
+}
+.btn:hover, .button:hover { transform: translateY(-2px); transition: transform .18s ease; }
+.muted, .subtle, small, .text-muted { color: var(--metal-muted) !important; }
+input, textarea, select {
+  background: #0f172a; border: 1px solid #2a3550; color: var(--metal-ink);
+  border-radius: 12px; padding: 10px 12px;
+}
